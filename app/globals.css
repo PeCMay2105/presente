@@ -1,0 +1,39 @@
+/* Tailwind v4 */
+@import "tailwindcss/preflight";
+@tailwind utilities;
+
+/* =========================
+   Estilos globais
+   ========================= */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  background-color: #e6f0fa; /* azul pastel */
+  color: #374151; /* gray-700 */
+  font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+/* =========================
+   Cartinha 💌
+   ========================= */
+
+.love-card {
+  background-color: #fff4cc; /* amarelo pastel */
+  border-radius: 2.5rem;
+  padding: 2.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+}
+
+.soft-text {
+  line-height: 1.8;
+}
+
+.heart {
+  color: #fadadd;
+}
